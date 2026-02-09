@@ -1,4 +1,5 @@
 import streamlit as st
+import os
 from openai import OpenAI
 
 # 1. 页面配置
